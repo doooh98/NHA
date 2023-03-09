@@ -1,288 +1,590 @@
-<html lang="en"><head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="">
-  <meta name="author" content="DooOh Kim">
-  <meta name="generator" content="Hugo 0.108.0">
-  <title>NHA</title>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="">
+    <meta name="author" content="DooOh Kim">
 
-  <!-- Favicons -->
-  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
-  <link rel="manifest" href="assets/site.webmanifest">
-  <meta name="msapplication-TileColor" content="#bf1e2e">
-  <meta name="theme-color" content="#bf1e2e">
+    <title>NHA</title>
 
-  <link rel="canonical" href="https://getbootstrap.com/docs/5.3/examples/carousel/">
+        <!-- CSS FILES -->        
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        
+        <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
 
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-GLhlTQ8iRABdZLl6O3oVMWSktQOp6b7In1Zl3/Jr59b6EGGoI1aFkw7cmDA6j6gD" crossorigin="anonymous">
+        <link href="css/bootstrap.min.css" rel="stylesheet">
 
-  <style>
-    .bd-placeholder-img {
-      font-size: 1.125rem;
-      text-anchor: middle;
-      -webkit-user-select: none;
-      -moz-user-select: none;
-      user-select: none;
-    }
+        <link href="css/bootstrap-icons.css" rel="stylesheet">
 
-    @media (min-width: 768px) {
-      .bd-placeholder-img-lg {
-        font-size: 3.5rem;
-      }
-    }
+        <link href="css/owl.carousel.min.css" rel="stylesheet">
 
-    .b-example-divider {
-      height: 3rem;
-      background-color: rgba(0, 0, 0, .1);
-      border: solid rgba(0, 0, 0, .15);
-      border-width: 1px 0;
-      box-shadow: inset 0 .5em 1.5em rgba(0, 0, 0, .1), inset 0 .125em .5em rgba(0, 0, 0, .15);
-    }
+        <link href="css/owl.theme.default.min.css" rel="stylesheet">
 
-    .b-example-vr {
-      flex-shrink: 0;
-      width: 1.5rem;
-      height: 100vh;
-    }
+        <link href="css/features.css" rel="stylesheet">
 
-    .bi {
-      vertical-align: -.125em;
-      fill: currentColor;
-    }
-
-    .nav-scroller {
-      position: relative;
-      z-index: 2;
-      height: 2.75rem;
-      overflow-y: hidden;
-    }
-
-    .nav-scroller .nav {
-      display: flex;
-      flex-wrap: nowrap;
-      padding-bottom: 1rem;
-      margin-top: -1px;
-      overflow-x: auto;
-      text-align: center;
-      white-space: nowrap;
-      -webkit-overflow-scrolling: touch;
-    }
-  </style>
-
-  
-  <!-- Custom styles for this template -->
-  <link href="nha.css" rel="stylesheet">
-</head>
-
-<body style="">
-  
-<header>
-  <nav class="navbar navbar-expand-md navbar-dark fixed-top" style ="background-color: #969089" >
-    <div class="container-fluid">
-      <div class="container">
-        <a class="navbar-brand" href="#">
-          <img src="assets/R.png" width="95.42" height="37.57">
-        </a>
-      </div>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarCollapse">
-        <ul class="navbar-nav me-auto mb-2 mb-md-0">
-          <li class="nav-item">
-            <a class="nav-link" href="#paragraph1">About</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#paragraph2">Recruitment</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#paragraph3">Welfare</a>
-          </li>
-        </ul>
-      </div>
-    </div>
-  </nav>
-</header>
-
-<main>
-
-<div id="myCarousel" class="carousel slide" data-bs-ride="carousel">
-  <div class="carousel-indicators">
-    <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="0" class="" aria-label="Slide 1"></button>
-    <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="1" aria-label="Slide 2" class="active" aria-current="true"></button>
-    <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="2" aria-label="Slide 3" class=""></button>
-  </div>
-  <div class="carousel-inner"> 
-    <div class="carousel-item">
-      <svg class="bd-placeholder-img" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" preserveAspectRatio="xMidYMid slice" focusable="false"><rect width="100%" height="100%" fill="#efd0ae"></rect></svg>
-      <div class="container">
-        <div class="carousel-caption text-start">
-          <h1>National Headhunting Agency</h1>
-          <p>NHA는 버지니아주에 위치한 리쿠르팅 회사로서 지원자들에게 최적의 회사를 추천하는 서비스를 제공하고 있습니다.</p>
-          <p><a class="btn btn-grey btn-lg " href="https://forms.gle/BYkJYV3EFqHbMKyz5">이력서 접수</a></p>
-        </div>
-      </div>
-    </div>
-    <div class="carousel-item active">
-      <svg class="bd-placeholder-img" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" preserveAspectRatio="xMidYMid slice" focusable="false"><rect width="100%" height="100%" fill="#efd0ae"></rect></svg>
-      <div class="container">
-        <div class="carousel-caption">
-          <h1>Partnerships</h1>
-          <p>Samsung, LG, SK, Lotte, Honda, BMW, Tesla, Chrysler, Hyundai, Kia 등 글로벌 기업들과 파트너십을 맺고 있습니다.</p>
-        </div>
-      </div>
-    </div>
-    <div class="carousel-item">
-      <svg class="bd-placeholder-img" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" preserveAspectRatio="xMidYMid slice" focusable="false"><rect width="100%" height="100%" fill="#efd0ae"></rect></svg>
-      <div class="container">
-        <div class="carousel-caption text-end">
-          <h1>FAQ</h1>
-          <p>채용공고에 관한 구체적인 내용 (회사정보, 지원자격, 잡디스크립션, 채용조건)은 아래의 이메일로 문의해 주시기 바랍니다. <br>
-            nhaconnected@gmail.com</p>
-          <p><a class="btn btn-grey btn-lg" href="#" onclick="copyEmail()" >문의</a></p>
-            <script>
-            function copyEmail() {
-              /* Get the email address */
-              var email = "nhaconnected@gmail.com";
-              
-              /* Create a temporary input element */
-              var tempInput = document.createElement("input");
-              
-              /* Set the input element's value to the email address */
-              tempInput.setAttribute("value", email);
-              
-              /* Add the input element to the document */
-              document.body.appendChild(tempInput);
-              
-              /* Select the input element's value */
-              tempInput.select();
-              
-              /* Copy the selected value to the clipboard */
-              document.execCommand("copy");
-              
-              /* Remove the temporary input element */
-              document.body.removeChild(tempInput);
-              
-              /* Alert the user that the email address has been copied */
-              alert("Email address copied to clipboard: " + email);
-            }
-            </script>
-        </div>
-      </div>
-    </div>
-  </div>
-  <button class="carousel-control-prev" type="button" data-bs-target="#myCarousel" data-bs-slide="prev">
-    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-    <span class="visually-hidden">Previous</span>
-  </button>
-  <button class="carousel-control-next" type="button" data-bs-target="#myCarousel" data-bs-slide="next">
-    <span class="carousel-control-next-icon" aria-hidden="true"></span>
-    <span class="visually-hidden">Next</span>
-  </button>
-</div>
+        <!-- Fabicon -->
+        <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+        <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
+        <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
+        <link rel="manifest" href="assets/site.webmanifest">
+        <meta name="msapplication-TileColor" content="#bf1e2e">
+        <meta name="theme-color" content="#bf1e2e">
 
 
-<!-- Marketing messaging and featurettes
-================================================== -->
-<!-- Wrap the rest of the page in another container to center all the content. -->
+    </head>
+    
+    <body id="top">
+    
+        <main>
 
-<div class="container marketing">
+            <nav class="navbar navbar-expand-lg bg-light fixed-top shadow-lg">
+                <div class="container">
+                    <a class="navbar-brand mx-auto d-lg-none" href="index.html">
+                        <img src="assets/R.png" width="143" height="56">
+                    </a>
 
-  <!-- Three columns of text below the carousel -->
-  <div class="row">
-    <div class="col-lg-4">
-      <svg class="bd-placeholder-img rounded-circle" width="140" height="140" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder: 140x140" preserveAspectRatio="xMidYMid slice" focusable="false"><title>Placeholder</title><rect width="100%" height="100%" fill="#969089"></rect><text x="50%" y="50%" fill="#969089" dy=".3em">140x140</text></svg>
-      <h2 class="fw-normal">Heading</h2>
-      <p>Some representative placeholder content for the three columns of text below the carousel. This is the first column.</p>
-      <p><a class="btn btn-grey" href="#">View details »</a></p>
-    </div><!-- /.col-lg-4 -->
-    <div class="col-lg-4">
-      <svg class="bd-placeholder-img rounded-circle" width="140" height="140" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder: 140x140" preserveAspectRatio="xMidYMid slice" focusable="false"><title>Placeholder</title><rect width="100%" height="100%" fill="#969089"></rect><text x="50%" y="50%" fill="#969089" dy=".3em">140x140</text></svg>
-      <h2 class="fw-normal">Heading</h2>
-      <p>Another exciting bit of representative placeholder content. This time, we've moved on to the second column.</p>
-      <p><a class="btn btn-grey" href="#">View details »</a></p>
-    </div><!-- /.col-lg-4 -->
-    <div class="col-lg-4">
-      <svg class="bd-placeholder-img rounded-circle" width="140" height="140" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder: 140x140" preserveAspectRatio="xMidYMid slice" focusable="false"><title>Placeholder</title><rect width="100%" height="100%" fill="#969089"></rect><text x="50%" y="50%" fill="#969089" dy=".3em">140x140</text></svg>
-      <h2 class="fw-normal">Heading</h2>
-      <p>And lastly this, the third column of representative placeholder content.</p>
-      <p><a class="btn btn-grey" href="#">View details »</a></p>
-    </div><!-- /.col-lg-4 -->
-  </div><!-- /.row -->
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav mx-auto">
+                            <li class="nav-item active">
+                                <a class="nav-link" href="#hero">Home</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="#about">About Us</a>
+                            </li>
+
+                            <a class="navbar-brand d-none d-lg-block" href="index.html">
+                                <img src="assets/R.png" width="143" height="56">
+                            </a>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="#reviews">Reviews</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="#booking">Contact</a>
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+            </nav>
+
+            <section class="hero" id="hero">
+                <div class="container">
+                    <div class="row">
+
+                        <div class="col-12">
+                            <div id="myCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+                                <div class="carousel-inner">
+                                    <div class="carousel-item active">
+                                        <img src="images/slider/portrait-successful-mid-adult-doctor-with-crossed-arms.jpg" class="img-fluid" alt="">
+                                    </div>
+
+                                    <div class="carousel-item">
+                                        <img src="images/slider/young-asian-female-dentist-white-coat-posing-clinic-equipment.jpg" class="img-fluid" alt="">
+                                    </div>
+
+                                    <div class="carousel-item">
+                                        <img src="images/slider/doctor-s-hand-holding-stethoscope-closeup.jpg" class="img-fluid" alt="">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="heroText d-flex flex-column justify-content-center">
+
+                                <h1 class="mt-auto mb-2">
+                                    Better
+                                    <div class="animated-info">
+                                        <span class="animated-item">service</span>
+                                        <span class="animated-item">welfare</span>
+                                        <span class="animated-item">lives</span>
+                                    </div>
+                                </h1>
+
+                                <p class="mb-4">NHA는 버지니아주에 위치한 리쿠르팅 회사로서 지원자들에게 최적의 회사를 추천하는 서비스를 제공하고 있습니다. <br>
+                                    채용공고에 관한 구체적인 내용 (회사정보, 지원자격, 잡디스크립션, 채용조건)은 아래의 이메일로 문의해 주시기 바랍니다.<br> <a href="" onclick="copyEmail()">nhaconnected@gmail.com<br></a></p>
+                                    
+
+                                <div class="heroLinks d-flex flex-wrap align-items-center">
+                                    <a class="custom-link me-4" href="https://forms.gle/BYkJYV3EFqHbMKyz5" target="blank_">이력서 지원</a>
+                                     <a class="custom-link me-4" href="mailto:nhaconnected@gmail.com" target="blank_">문의</a>
+                                        <script>
+                                        function copyEmail() {
+                                        /* Get the email address */
+                                        var email = "nhaconnected@gmail.com";
+                                        
+                                        /* Create a temporary input element */
+                                        var tempInput = document.createElement("input");
+                                        
+                                        /* Set the input element's value to the email address */
+                                        tempInput.setAttribute("value", email);
+                                        
+                                        /* Add the input element to the document */
+                                        document.body.appendChild(tempInput);
+                                        
+                                        /* Select the input element's value */
+                                        tempInput.select();
+                                        
+                                        /* Copy the selected value to the clipboard */
+                                        document.execCommand("copy");
+                                        
+                                        /* Remove the temporary input element */
+                                        document.body.removeChild(tempInput);
+                                        
+                                        /* Alert the user that the email address has been copied */
+                                        alert("Email address copied to clipboard: " + email);
+                                        }
+                                        </script>
+
+                            
+                                    
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+            <section class="section-padding" id="about">
+                <div class="container">
+                    <div class="row">
+
+                        <div class="col-lg-6 col-md-6 col-12">
+                            <h2 class="mb-lg-3 mb-3">About Us</h2>
+
+                            <p>You n via PayPal if this template is good and useful for your work.</p>
+                                
+                        </div>
+                        <div class="col-lg-4 col-md-5 col-12 mx-auto">
+                            <div class="featured-circle bg-white shadow-lg d-flex justify-content-center align-items-center">
+                                <p class="featured-text"><span class="featured-number">8</span> Years<br> of Experiences</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
 
 
-  <!-- START THE FEATURETTES -->
-  <section id= "paragraph1">
-    <hr class="featurette-divider">
-    <div class="row featurette">
-      <div class="col-md-7">
-        <h2 class="featurette-heading fw-normal lh-1"><span class="text-muted">About </span></h2>
-        <p class="lead">근무지역
-          미국 전지역 - 오픈 포지션에 따라 근무지역 변동<br><br>
-          전형절차<br>
-          1차 – 이력서 검토<br>
-          2차 – 비디오 인터뷰<br>
-          3차 – 온사이트 인터뷰 (비용은 회사에서 지원합니다)<br><br>
-          연봉 - 협의
-          </p>
-      </div>
-      <div class="col-md-5">
-        <svg class="bd-placeholder-img bd-placeholder-img-lg featurette-image img-fluid mx-auto" width="500" height="500" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder: 500x500" preserveAspectRatio="xMidYMid slice" focusable="false"><title>Placeholder</title><rect width="100%" height="100%" fill="#eee"></rect><text x="50%" y="50%" fill="#aaa" dy=".3em">500x500</text></svg>
-      </div>
-    </div>
-  </section>
+            <section class="gallery">
+                <div class="container">
+                    <div class="row">
 
-  <section id= "paragraph2">
-    <hr class="featurette-divider">
-    <div class="row featurette">
-      <div class="col-md-7 order-md-2">
-        <h2 class="featurette-heading fw-normal lh-1"><span class="text-muted">Recruitment </span>(모집부문)</h2>
-        <p class="lead">■ Accounting, Finance, Marketing, Purchasing, HR<br>
-          ■ Logistics<br>
-          ■ SCM<br>
-          ■ Material Planner<br>
-          ■ Quality Control Engineer <br>
-          ■ Production Control Engineer<br>
-          ■ Process Engineer<br>
-          ■ Chemical Engineer<br>
-          ■ Mechanical Engineer<br>
-          ■ Electrical Engineer<br>
-          ■ Development, IT specialist</p>
-      </div>
-      <div class="col-md-5 order-md-1">
-        <svg class="bd-placeholder-img bd-placeholder-img-lg featurette-image img-fluid mx-auto" width="500" height="500" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder: 500x500" preserveAspectRatio="xMidYMid slice" focusable="false"><title>Placeholder</title><rect width="100%" height="100%" fill="#eee"></rect><text x="50%" y="50%" fill="#aaa" dy=".3em">500x500</text></svg>
-      </div>
-    </div>
-  </section>
-  <section id= "paragraph3"></section>
-    <hr class="featurette-divider">
-    <div class="row featurette">
-      <div class="col-md-7">
-        <h2 class="featurette-heading fw-normal lh-1"><span class="text-muted">Welfare Benefits</span>(복지혜택)</h2>
-        <p class="lead">의료보험, 401K, Paid Vacation, Paid Sick Days, 취업비자, 영주권, 리로케이션 비용 지원</p>
-      </div>
-      <div class="col-md-5">
-        <svg class="bd-placeholder-img bd-placeholder-img-lg featurette-image img-fluid mx-auto" width="500" height="500" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder: 500x500" preserveAspectRatio="xMidYMid slice" focusable="false"><title>Placeholder</title><rect width="100%" height="100%" fill="#eee"></rect><text x="50%" y="50%" fill="#aaa" dy=".3em">500x500</text></svg>
-      </div>
-    </div>
-  </section>
+                        <div class="col-lg-6 col-6 ps-0">
+                            <img src="images/gallery/medium-shot-man-getting-vaccine.jpg" class="img-fluid galleryImage" alt="get a vaccine" title="get a vaccine for yourself">
+                        </div>
 
-  <hr class="featurette-divider">
+                        <div class="col-lg-6 col-6 pe-0">
+                            <img src="images/gallery/female-doctor-with-presenting-hand-gesture.jpg" class="img-fluid galleryImage" alt="wear a mask" title="wear a mask to protect yourself">
+                        </div>
 
-  <!-- /END THE FEATURETTES -->
+                    </div>
+                </div>
+            </section>
 
-</div><!-- /.container -->
+            <section class="section-padding pb-0" id="timeline">
+                <div class="container">
+                    <div class="row">
 
+                        <h2 class="text-center mb-lg-5 mb-4">Process</h2>
+                        
+                        <div class="timeline">
+                            <div class="row g-0 justify-content-end justify-content-md-around align-items-start timeline-nodes">
+                                <div class="col-9 col-md-5 me-md-4 me-lg-0 order-3 order-md-1 timeline-content bg-white shadow-lg">
+                                    <h3 class=" text-light">이력서 검토</h3>
 
-<!-- FOOTER -->
-<footer class="container">
-  <p class="float-end"><a href="#">Back to top</a></p>
-  <p>© 2015–2022 Company, Inc. · <a href="#">Privacy</a> · <a href="#">Terms</a></p>
-</footer>
-</main>
+                                    <p>고객님의 이력서 검토 후, 현재 가능한 회사 및 직책을 추천해드립니다.</p>
+                                </div>
 
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js" integrity="sha384-w76AqPfDkMBDXo30jS1Sgez6pr3x5MlQ1ZAGC+nuZB+EYdgRZgiwxhTBTkF7CXvN" crossorigin="anonymous"></script>
+                                <div class="col-3 col-sm-1 order-2 timeline-icons text-md-center">
+                                    <i class="bi-patch-check-fill timeline-icon"></i>
+                                </div>
 
-</body></html>
+                                <div class="col-9 col-md-5 ps-md-3 ps-lg-0 order-1 order-md-3 py-4 timeline-date">
+                                    <time>1st Step</time>
+                                </div>
+                            </div>
+
+                            <div class="row g-0 justify-content-end justify-content-md-around align-items-start timeline-nodes my-lg-5 my-4">
+                                <div class="col-9 col-md-5 ms-md-4 ms-lg-0 order-3 order-md-1 timeline-content bg-white shadow-lg">
+                                    <h3 class=" text-light">면접</h3>
+
+                                    <p> 해당 회사의 면접 예약 및 질문사항에 대해 답변해드립니다. 추가로 면접 불참 방지를 위하여 보증금 100불을 받습니다. 면접 합격 즉시 되돌려 드립니다.<a href="" target="_blank">보증금 관련 절차</a> website.</p>
+                                </div>
+
+                                <div class="col-3 col-sm-1 order-2 timeline-icons text-md-center">
+                                    <i class="bi-book timeline-icon"></i>
+                                </div>
+
+                                <div class="col-9 col-md-5 pe-md-3 pe-lg-0 order-1 order-md-3 py-4 timeline-date">
+                                    <time>2nd Step</time>
+                                </div>
+                            </div>
+
+                            <div class="row g-0 justify-content-end justify-content-md-around align-items-start timeline-nodes">
+                                <div class="col-9 col-md-5 me-md-4 me-lg-0 order-3 order-md-1 timeline-content bg-white shadow-lg">
+                                    <h3 class=" text-light">온사이트 인터뷰</h3>
+
+                                    <p>비용은 회사에서 지원합니다.</p>
+                                </div>
+
+                                <div class="col-3 col-sm-1 order-2 timeline-icons text-md-center">
+                                    <i class="bi-file-medical timeline-icon"></i>
+                                </div>
+
+                                <div class="col-9 col-md-5 ps-md-3 ps-lg-0 order-1 order-md-3 py-4 timeline-date">
+                                    <time>3rd Step</time>
+                                </div>
+                            </div>
+
+                            <div class="row g-0 justify-content-end justify-content-md-around align-items-start timeline-nodes my-lg-5 my-4">
+                                <div class="col-9 col-md-5 ms-md-4 ms-lg-0 order-3 order-md-1 timeline-content bg-white shadow-lg">
+                                    <h3 class=" text-light">복지협의</h3>
+
+                                    <p class="mb-0 pb-0">합격/불합격 통보 후, 합격 시 고객님과 연봉 및 복지혜택에 대하여 최적의 방안을 협의합니다.<br><br></p>
+                                    
+                                    <p>의료보험, 401K, Paid Vacation, Paid Sick Days, 취업비자, 영주권
+                                        리로케이션 비용은 필수로 지원 해드립니다.</p>
+                                </div>
+
+                                <div class="col-3 col-sm-1 order-2 timeline-icons text-md-center">
+                                    <i class="bi-globe timeline-icon"></i>
+                                </div>
+
+                                <div class="col-9 col-md-5 pe-md-3 pe-lg-0 order-1 order-md-3 py-4 timeline-date">
+                                    <time>4th Step</time>
+                                </div>
+                            </div>
+
+                            <div class="row g-0 justify-content-end justify-content-md-around align-items-start timeline-nodes">
+                                <div class="col-9 col-md-5 me-md-4 me-lg-0 order-3 order-md-1 timeline-content bg-white shadow-lg">
+                                    <h3 class=" text-light">관리</h3>
+
+                                    <p>취직 이후에도 고객님의 이직 및 여러 부문에 대한 관리 서비스를 해드립니다. <a rel="nofollow" href="https://templatemo.com/contact" target="_parent">visit our contact page</a> for more information.</p>
+                                </div>
+
+                                <div class="col-3 col-sm-1 order-2 timeline-icons text-md-center">
+                                    <i class="bi-person timeline-icon"></i>
+                                </div>
+
+                                <div class="col-9 col-md-5 ps-md-3 ps-lg-0 order-1 order-md-3 py-4 timeline-date">
+                                    <time>5th Step</time>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+            <section class="section-padding pb-0" id="reviews">
+                <div class="container">
+                    <div class="row">
+
+                        <div class="col-12">
+                            <h2 class="text-center mb-lg-5 mb-4">Our Customers</h2>
+
+                            <div class="owl-carousel reviews-carousel">
+
+                                <figure class="reviews-thumb d-flex flex-wrap align-items-center rounded">
+                                    <div class="reviews-stars">
+                                        <i class="bi-star-fill"></i>
+                                        <i class="bi-star-fill"></i>
+                                        <i class="bi-star-fill"></i>
+                                        <i class="bi-star-fill"></i>
+                                        <i class="bi-star"></i>
+                                    </div>
+
+                                    <p class="text-primary d-block mt-2 mb-0 w-100"><strong>Best Care</strong></p>
+
+                                    <p class="reviews-text w-100">코로나로 인하여 사직을 당할 즈음에 다른 회사로 이직 시켜주셔서 너무 감사했습니다.</p>
+
+                                    <img src="images/reviews/beautiful-woman-face-portrait-brown-background.jpeg" class="img-fluid reviews-image" alt="">
+
+                                    <figcaption class="ms-4">
+                                        <strong>홍길동</strong>
+
+                                        <span class="text-muted">Software Engineer at Meta</span>
+                                    </figcaption>
+                                </figure>
+
+                                <figure class="reviews-thumb d-flex flex-wrap align-items-center rounded">
+                                    <div class="reviews-stars">
+                                        <i class="bi-star-fill"></i>
+                                        <i class="bi-star-fill"></i>
+                                        <i class="bi-star-fill"></i>
+                                        <i class="bi-star-fill"></i>
+                                        <i class="bi-star"></i>
+                                    </div>
+
+                                    <p class="text-primary d-block mt-2 mb-0 w-100"><strong>Doctor cares everyone!</strong></p>
+
+                                    <p class="reviews-text w-100">Donec in elementum orci, nec posuere ligula. Quisque vulputate diam et ullamcorper ullamcorper. Pellentesque vestibulum neque at leo fermentum mattis.</p>
+
+                                    <img src="images/reviews/senior-man-wearing-white-face-mask-covid-19-campaign-with-design-space.jpeg" class="img-fluid reviews-image" alt="">
+
+                                    <figcaption class="ms-4">
+                                        <strong>Ben Walker</strong>
+
+                                        <span class="text-muted">Recovered</span>
+                                    </figcaption>
+                                </figure>
+
+                                <figure class="reviews-thumb d-flex flex-wrap align-items-center rounded">
+                                    <div class="reviews-stars">
+                                        <i class="bi-star-fill"></i>
+                                        <i class="bi-star-fill"></i>
+                                        <i class="bi-star-fill"></i>
+                                        <i class="bi-star-fill"></i>
+                                        <i class="bi-star-fill"></i>
+                                    </div>
+
+                                    <p class="text-primary d-block mt-2 mb-0 w-100"><strong>Great services!</strong></p>
+
+                                    <p class="reviews-text w-100">Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Donec sit amet velit vitae purus aliquam efficitur.</p>
+
+                                    <img src="images/reviews/portrait-british-woman.jpeg" class="img-fluid reviews-image" alt="">
+
+                                    <figcaption class="ms-4">
+                                        <strong>Laura Zono</strong>
+
+                                        <span class="text-muted">New Patient</span>
+                                    </figcaption>
+                                </figure>
+
+                                <figure class="reviews-thumb d-flex flex-wrap align-items-center rounded">
+                                    <div class="reviews-stars">
+                                        <i class="bi-star-fill"></i>
+                                        <i class="bi-star-fill"></i>
+                                        <i class="bi-star-fill"></i>
+                                        <i class="bi-star"></i>
+                                        <i class="bi-star"></i>
+                                    </div>
+
+                                    <p class="text-primary d-block mt-2 mb-0 w-100"><strong>Best Advices</strong></p>
+
+                                    <p class="reviews-text w-100">Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Maecenas faucibus mollis interdum. Donec ullamcorper nulla non metus auctor fringilla.</p>
+
+                                    <img src="images/reviews/woman-wearing-mask-face-closeup-covid-19-green-background.jpeg" class="img-fluid reviews-image" alt="">
+
+                                    <figcaption class="ms-4">
+                                        <strong>Rosey</strong>
+
+                                        <span class="text-muted">Almost Recovered</span>
+                                    </figcaption>
+                                </figure>
+                               
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+            <section class="section-padding" id="booking">
+                <div class="container">
+                    <div class="row">
+                    
+                        <div class="col-lg-8 col-12 mx-auto">
+                            <div class="booking-form">
+                                
+                                <h2 class="text-center mb-lg-3 mb-2">Contact Us</h2>
+                            
+                                <form role="form" action="mailto:doooh98@gmail.com" method="post" enctype="text/plain">
+                                    <div class="row">
+                                        <div class="col-lg-6 col-12">
+                                            <input type="text" name="name" id="name" class="form-control" placeholder="Full name" required>
+                                        </div>
+
+                                        <div class="col-lg-6 col-12">
+                                            <input type="email" name="email" id="email" pattern="[^ @]*@[^ @]*" class="form-control" placeholder="Email address" required>
+                                        </div>
+
+                                        <div class="col-lg-6 col-12">
+                                            <input type="telephone" name="phone" id="phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" class="form-control" placeholder="Phone: 123-456-7890">
+                                        </div>
+
+                                        <div class="col-lg-6 col-12">
+                                            <input type="date" name="date" id="date" value="" class="form-control">
+                                            
+                                        </div>
+
+                                        <div class="col-12">
+                                            <textarea class="form-control" rows="5" id="message" name="message" placeholder="Additional Message"></textarea>
+                                        </div>
+
+                                        <div class="col-lg-3 col-md-4 col-6 mx-auto">
+                                            <button type="submit" class="form-control" id="submit-button">상담예약</button>
+                                        </div>
+                                    </div>
+                                </form>
+
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+            <section class="section-padding" id="about">
+                <div class="container">
+                    <div class="row">
+                            <h2>모집부문</h2>
+
+                            <p> Accounting | Finance | Marketing | Purchasing | HR | 
+                                | Logisticsbr
+                                | SCM
+                                | Material Planner
+                                | Quality Control Engineer
+                                | Production Control Engineer
+                                | Process Engineer
+                                | Chemical Engineer
+                                | Mechanical Engineer
+                                | Electrical Engineer
+                                | Development | IT specialist
+                            </p>
+
+                            <br><br>
+                            <p>근무지역: 미국 전지역 - 오픈 포지션에 따라 근무지역 변동</p>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+            <section class="section-padding pb-0" >
+                <div class="slider-area container">
+                    <div class="row">
+                        <div class="col-12">
+                            <h2 class="text-center mb-lg-5 mb-4" style="padding-bottom:30px;">Our Partners<br></h2>
+                        </div>
+                        <div class="wrapper">
+                            <div class="logo_track">
+                                <div class="logo_item" style="padding-top:30px;">
+                                    <img src="images/Samsung.png" width="150.72" height="50.22" alt="">
+                                </div>
+                                <div class="logo_item" style="padding-top:20px;">
+                                    <img src="images/LG.png" width="150.519" height="71.5183" alt="">
+                                </div>
+                                <div class="logo_item">
+                                    <img src="images/Sk.png" width="122.419" height="99.5673" alt="">
+                                </div>
+                                <div class="logo_item" style="padding-top:30px;">
+                                    <img src="images/Lotte.png" width="169.059" height="52.9518" alt="">
+                                </div>
+                                <div class="logo_item">
+                                    <img src="images/Honda.png" width="112.752" height="109.256" alt="">
+                                </div>
+                                <div class="logo_item">
+                                    <img src="images/Bmw.png" width="110.981" height="110.981" alt="">
+                                </div>
+                                <div class="logo_item">
+                                    <img src="images/Tesla.png" width="97.2401" height="124.759" alt="">
+                                </div>
+                                <div class="logo_item" style="padding-top:35px;">
+                                    <img src="images/Chrysler.png" width="180.209" height="41.8288" alt="">
+                                </div>
+                                <div class="logo_item" style="padding-top:25px;">
+                                    <img src="images/Hyundai.png" width="151.417" height="70.5481" alt="">
+                                </div>
+                                <div class="logo_item" style="padding-top:40px;">
+                                    <img src="images/Kia.png" width="179.532" height="41.9972" alt="">
+                                </div>
+                                <div class="logo_item" style="padding-top:35px;">
+                                    <img src="images/Hyosung.png" width="175.1385" height="46.9845" alt="">
+                                </div>
+                                <div class="logo_item" style="padding-top:35px;">
+                                    <img src="images/Hanwha.png" width="174.1905" height="47.61" alt="">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            
+            
+
+        </main>
+
+        <footer class="site-footer section-padding" id="contact">
+            <div class="container">
+                <div class="row">
+
+                    <div class="col-lg-5 me-auto col-12">
+                        <h5 class="mb-lg-4 mb-3">Opening Hours</h5>
+
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item d-flex">
+                                Sunday : Closed
+                            </li>
+
+                            <li class="list-group-item d-flex">
+                                Monday, Tuesday - Firday
+                                <span>8:00 AM - 3:30 PM</span>
+                            </li>
+
+                            <li class="list-group-item d-flex">
+                                Saturday
+                                <span>10:30 AM - 5:30 PM</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="col-lg-2 col-md-6 col-12 my-4 my-lg-0">
+                        <h5 class="mb-lg-4 mb-3">Our Agency</h5>
+
+                        <p><a href="mailto:nhaconnected@gmail.com">nhaconnected@gmail.com</a><p>
+
+                        <p>123 Digital Art Street, San Diego, CA 92123</p>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6 col-12 ms-auto">
+                        <h5 class="mb-lg-4 mb-3">Socials</h5>
+
+                        <ul class="social-icon">
+                            <li><a href="#" class="social-icon-link bi-facebook"></a></li>
+
+                            <li><a href="#" class="social-icon-link bi-twitter"></a></li>
+
+                            <li><a href="#" class="social-icon-link bi-instagram"></a></li>
+
+                            <li><a href="#" class="social-icon-link bi-youtube"></a></li>
+                        </ul>
+                    </div>
+
+                    <!-- <div class="col-lg-3 col-12 ms-auto mt-4 mt-lg-0"> -->
+                    <div>
+                        <p class="copyright-text"><br><br>Copyright © National Headhunting Agency, LLC 2015 
+                        <br><br>Design: <a href="https://www.linkedin.com/in/discord" target="_parent">DooOh Kim</a></p>
+                    </div>
+
+                </div>
+            </section>
+        </footer>
+
+        <!-- JAVASCRIPT FILES -->
+        <script src="js/jquery.min.js"></script>
+        <script src="js/bootstrap.bundle.min.js"></script>
+        <script src="js/owl.carousel.min.js"></script>
+        <script src="js/scrollspy.min.js"></script>
+        <script src="js/custom.js"></script>
+<!--
+
+TemplateMo 566 Medic Care
+
+https://templatemo.com/tm-566-medic-care
+
+-->
+    </body>
+</html>
