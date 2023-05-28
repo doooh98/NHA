@@ -216,20 +216,16 @@ strong {
 .animated-item {
   display: block;
   opacity: 0;
-  overflow: hidden;
+  /* overflow: hidden; */
   position: absolute;
   top: 0;
   right: 0;
   left: 0;
-  animation: BottomTotop 6s linear infinite 0s;
+  animation: BottomTotop 4s linear infinite;
 }
 
-.animated-item:nth-child(2n+2) {
+.animated-item:nth-child(2n+1) {
   animation-delay: 2s;
-}
-
-.animated-item:nth-child(3n+3) {
-  animation-delay: 4s;
 }
 
 @keyframes BottomTotop {
