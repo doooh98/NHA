@@ -221,11 +221,11 @@ strong {
   top: 0;
   right: 0;
   left: 0;
-  animation: BottomTotop 4s linear infinite;
+  animation: BottomTotop 6s linear infinite;
 }
 
 .animated-item:nth-child(2n+1) {
-  animation-delay: 2s;
+  animation-delay: 3s;
 }
 
 @keyframes BottomTotop {
