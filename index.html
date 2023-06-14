@@ -34,7 +34,11 @@
         <meta name="msapplication-TileColor" content="#bf1e2e">
         <meta name="theme-color" content="#bf1e2e">
 
-
+        <style>
+            .bold-text {
+                font-weight: bold;
+            }
+        </style>
     </head>
     
     <body id="top">
@@ -53,30 +57,60 @@
 
                     <div class="collapse navbar-collapse" id="navbarNav">
                         <ul class="navbar-nav mx-auto">
-                            <li class="nav-item active">
-                                <a class="nav-link" href="#hero">Home</a>
-                            </li>
+                            <!-- <li class="nav-item active">
+                                <a class="nav-link" href="index.html">Home</a>
+                            </li> -->
 
                             <li class="nav-item">
                                 <a class="nav-link" href="#about">About Us</a>
                             </li>
 
-                            <a class="navbar-brand d-none d-lg-block" href="index.html">
-                                <img src="assets/R.png" width="143" height="56">
-                            </a>
-
                             <li class="nav-item">
                                 <a class="nav-link" href="#process">Process</a>
                             </li>
 
+                            <a class="navbar-brand d-none d-lg-block" href="./index.html">
+                                <img src="../assets/R.png" width="143" height="56">
+                            </a>
+
                             <li class="nav-item">
                                 <a class="nav-link" href="#booking">Contact</a>
                             </li>
+                            <li class="nav-item active">
+                                <style>
+                                    .nav-link:hover {
+                                        opacity: 1 !important;
+                                    }
+                                </style>
+                                <a class="nav-link" onclick="toggleLanguage()" href="javascript:void(0);">
+                                    <span id="korean-text">Korean</span>/<span id="english-text">English</span>
+                                </a>
+                            </li>
                         </ul>
                     </div>
-
                 </div>
             </nav>
+            <script>
+                function toggleLanguage() {
+                    var currentUrl = window.location.href;
+        
+                    if (currentUrl.indexOf('/en/') !== -1) {
+                        // If we are on the English site, switch to the Korean site
+                        window.location.href = currentUrl.replace('/en/', '/');
+                    } else {
+                        // If we are on the Korean site, switch to the English site
+                        window.location.href = currentUrl.replace('/index.html', '/en/index.html');
+                    }
+                }
+                
+                // Set text to bold based on the current language
+                var currentUrl = window.location.href;
+                if (currentUrl.indexOf('/en/') !== -1) {
+                    document.getElementById('english-text').classList.add('bold-text');
+                } else {
+                    document.getElementById('korean-text').classList.add('bold-text');
+                }
+            </script>
 
             <section class="hero" id="hero">
                 <div class="container">
