@@ -92,18 +92,20 @@
             </nav>
             <script>
                 function toggleLanguage() {
-                    var currentUrl = window.location.href;
-                    console.log("Current URL:", currentUrl);
+                    var currentPath = window.location.pathname;
+                    console.log("Current Path:", currentPath);
                 
-                    if (currentUrl.indexOf('/en/') !== -1) {
-                        var newUrl = currentUrl.replace('/en/', '/');
+                    if (currentPath.indexOf('/en/') !== -1) {
+                        var newUrl = currentPath.replace('/en/', '/');
                         console.log("Switching to Korean site:", newUrl);
-                        window.location.href = newUrl;
+                        window.location.pathname = newUrl;
                     } else {
-                        var newUrl = currentUrl.replace(/(\/index.html)?$/, '/en/index.html');
+                        var newPath = currentPath.replace(/\/?$/, '/en/index.html');
+                        var newUrl = window.location.origin + newPath;
                         console.log("Switching to English site:", newUrl);
                         window.location.href = newUrl;
                     }
+                }}
                 }
                 
                 
