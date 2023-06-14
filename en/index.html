@@ -93,15 +93,19 @@
             <script>
                 function toggleLanguage() {
                     var currentUrl = window.location.href;
-        
+                    console.log("Current URL:", currentUrl);
+                
                     if (currentUrl.indexOf('/en/') !== -1) {
-                        // If we are on the English site, switch to the Korean site
-                        window.location.href = currentUrl.replace('/en/', '/');
+                        var newUrl = currentUrl.replace('/en/', '/');
+                        console.log("Switching to Korean site:", newUrl);
+                        window.location.href = newUrl;
                     } else {
-                        // If we are on the Korean site, switch to the English site
-                        window.location.href = currentUrl.replace('/index.html', '/en/index.html');
+                        var newUrl = currentUrl.replace(/(\/index.html)?$/, '/en/index.html');
+                        console.log("Switching to English site:", newUrl);
+                        window.location.href = newUrl;
                     }
                 }
+                
                 
                 // Set text to bold based on the current language
                 var currentUrl = window.location.href;
