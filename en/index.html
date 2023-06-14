@@ -95,16 +95,17 @@
                     var currentPath = window.location.pathname;
                     console.log("Current Path:", currentPath);
                 
+                    var newUrl;
                     if (currentPath.indexOf('/en/') !== -1) {
-                        var newUrl = currentPath.replace('/en/', '/');
-                        console.log("Switching to Korean site:", newUrl);
-                        window.location.pathname = newUrl;
+                        // Currently on English page, switch to Korean
+                        newUrl = window.location.origin + '/';
                     } else {
-                        var newPath = currentPath.replace(/\/?$/, '/en/index.html');
-                        var newUrl = window.location.origin + newPath;
-                        console.log("Switching to English site:", newUrl);
-                        window.location.href = newUrl;
+                        // Currently on Korean page or base, switch to English
+                        newUrl = window.location.origin + '/en/index.html';
                     }
+                    
+                    console.log("Switching to:", newUrl);
+                    window.location.href = newUrl;
                 }
                 
                 
