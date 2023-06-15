@@ -38,6 +38,29 @@
             .bold-text {
                 font-weight: bold;
             }
+
+            .nav-side {
+                display:flex;
+                list-style: none;
+                justify-content: flex-end;
+                padding: 20px;
+            }
+
+            .nav-start {
+                padding: 0px 24px 0px 21px;
+                color:#F8F9FA;
+            }
+            #home {
+                cursor: default;
+                pointer-events: none;
+                color: inherit; /* Optional: to keep the color unchanged on hover */
+                text-decoration: none; /* Optional: to remove underline on hover */
+                color:#F8F9FA;
+            }
+
+            .nav-side:hover {
+                color:black;
+            }
         </style>
     </head>
     
@@ -54,40 +77,50 @@
                     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                         <span class="navbar-toggler-icon"></span>
                     </button>
-
+                    
                     <div class="collapse navbar-collapse" id="navbarNav">
+                        <div class="nav-start">
+                            <a id="home" href="javascript:void(0)">Home</a>
+                        </div>
+                        
                         <ul class="navbar-nav mx-auto">
-                            <!-- <li class="nav-item active">
+                            <li class="nav-item active">
                                 <a class="nav-link" href="index.html">Home</a>
-                            </li> -->
+                            </li>
 
                             <li class="nav-item">
                                 <a class="nav-link" href="#about">About Us</a>
                             </li>
 
-                            <li class="nav-item">
-                                <a class="nav-link" href="#process">Process</a>
-                            </li>
-
                             <a class="navbar-brand d-none d-lg-block" href="./index.html">
-                                <img src="../assets/R.png" width="143" height="56">
+                                <img src="./assets/R.png" width="143" height="56">
                             </a>
 
                             <li class="nav-item">
+                                <a class="nav-link" href="#process">Process</a>
+                            </li>
+                            
+                            <li class="nav-item">
                                 <a class="nav-link" href="#booking">Contact</a>
                             </li>
-                            <li class="nav-item active">
-                                <style>
-                                    .nav-link:hover {
-                                        opacity: 1 !important;
-                                    }
-                                </style>
-                                <a class="nav-link" onclick="toggleLanguage()" href="javascript:void(0);">
-                                    <span id="korean-text">Korean</span>/<span id="english-text">English</span>
-                                </a>
-                            </li>
+<!-- 
+                            <li class="nav-item">
+                                <a class="nav-link" href="#reviews">Reviews</a>
+                            </li> -->
+
                         </ul>
+                        <div class="nav-item">
+                            <style>
+                                .nav-link:hover {
+                                    opacity: 1 !important;
+                                }
+                            </style>
+                            <a class = "nav-side" onclick="toggleLanguage()" href="javascript:void(0);">
+                                <span id="korean-text">KR</span>/<span id="english-text">EN</span>
+                            </a>
+                        </div>
                     </div>
+                    
                 </div>
             </nav>
             <script>
