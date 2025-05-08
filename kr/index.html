@@ -16,21 +16,21 @@
         
         <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
 
-        <link href="../css/bootstrap.min.css" rel="stylesheet">
+        <link href="css/bootstrap.min.css" rel="stylesheet">
 
-        <link href="../css/bootstrap-icons.css" rel="stylesheet">
+        <link href="css/bootstrap-icons.css" rel="stylesheet">
 
-        <link href="../css/owl.carousel.min.css" rel="stylesheet">
+        <link href="css/owl.carousel.min.css" rel="stylesheet">
 
-        <link href="../css/owl.theme.default.min.css" rel="stylesheet">
+        <link href="css/owl.theme.default.min.css" rel="stylesheet">
 
-        <link href="../css/features.css" rel="stylesheet">
+        <link href="css/features.css" rel="stylesheet">
 
         <!-- Fabicon -->
-        <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
-        <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32x32.png">
-        <link rel="icon" type="image/png" sizes="16x16" href="../assets/favicon-16x16.png">
-        <link rel="manifest" href="../assets/site.webmanifest">
+        <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+        <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
+        <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
+        <link rel="manifest" href="assets/site.webmanifest">
         <meta name="msapplication-TileColor" content="#bf1e2e">
         <meta name="theme-color" content="#bf1e2e">
 
@@ -58,6 +58,7 @@
             .nav-side:hover {
                 color:black;
             }
+
             .nav-link {
                 font-size: 18px !important;
             }
@@ -71,7 +72,7 @@
             <nav class="navbar navbar-expand-lg bg-light fixed-top shadow-lg">
                 <div class="container">
                     <a class="navbar-brand mx-auto d-lg-none" href="index.html">
-                        <img src="../assets/R.png" width="143" height="56">
+                        <img src="assets/R.png" width="143" height="56">
                     </a>
 
                     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
@@ -93,7 +94,7 @@
                             </li>
 
                             <a class="navbar-brand d-none d-lg-block" href="index.html">
-                                <img src="../assets/R.png" width="143" height="56">
+                                <img src="./assets/R.png" width="143" height="56">
                             </a>
 
                             <li class="nav-item">
@@ -103,11 +104,6 @@
                             <li class="nav-item">
                                 <a class="nav-link" href="#booking">Contact</a>
                             </li>
-<!-- 
-                            <li class="nav-item">
-                                <a class="nav-link" href="#reviews">Reviews</a>
-                            </li> -->
-
                         </ul>
                         <div class="nav-item" style="font-size:19px;">
                             <style>
@@ -142,12 +138,13 @@
                 }
                 
                 
+                
                 // Set text to bold based on the current language
                 var currentUrl = window.location.href;
-                if (currentUrl.indexOf('/en/') !== -1) {
-                    document.getElementById('english-text').classList.add('bold-text');
-                } else {
+                if (currentUrl.indexOf('/kr/') !== -1) {
                     document.getElementById('korean-text').classList.add('bold-text');
+                } else {
+                    document.getElementById('english-text').classList.add('bold-text');
                 }
             </script>
 
@@ -159,7 +156,7 @@
                             <div id="myCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
                                 <div class="carousel-inner">
                                     <div class="carousel-item active">
-                                        <img src="../images/slider/1920_1280_write.jpeg" class="img-fluid" alt="">
+                                        <img src="images/slider/1920_1280_write.jpeg" class="img-fluid" alt="">
                                     </div>
                                 </div>
                             </div>
@@ -178,10 +175,10 @@
                                     
 
                                 <div class="heroLinks d-flex flex-wrap align-items-center">
-                                    <a class="custom-link me-4" href="https://forms.gle/NKW5bSjRZ9ynvGwP9"
-                                     target="blank_">Apply</a>
+                                    <a class="custom-link me-4" href="https://forms.gle/8uZFLST1ZcZ6WsF99"
+                                     target="blank_">이력서 지원</a>
                                      <a class="custom-link me-4" href="mailto:nhaconnected@gmail.com"
-                                      target="blank_">Inquiries</a>
+                                      target="blank_">문의</a>
                                         <script>
                                         function copyEmail() {
                                         /* Get the email address */
@@ -227,17 +224,11 @@
                         <div class="col-lg-6 col-md-6 col-12">
                             <h2 class="mb-lg-3 mb-3">About Us</h2>
 
-                            <p>Founded in July 2015 in Virginia, USA, NHA is a recruitment company with the ambition: 
-                                <b>“Completing Our People and Business Value”</b>. 
-                                We recommend the best talents for companies and provide the best opportunities for candidates.</p>
+                            <p>NHA는 <b>'사람과 기업을 가치 있게 만든다’</b>는 것을 목적으로 2015년 7월 미국 버지니아주에 설립된 리크루트먼트 회사입니다. 우리는 기업에게는 최적의 우수한 인재들을 추천하고, 후보자들에게는 성공적인 커리어를 쌓을 수 있도록 최고의 서비스를 제공하고 있습니다.</p>
 
-                            <p>Utilizing a professional recruiting system for each field, we actively 
-                                reflect on the various opinions of companies and candidates. Not only our strong dedication contributes to 
-                                the growth of companies and candidates, but also the platform's scale, balance,
-                                 and diversity have enabled high-quality global recruitment.</p>
+                            <p>기업별 특성화된 수요와 후보자들의 의견을 적극적으로 반영하기 위하여 각 부문별로 전문적인 리크루터 체제를 운영하고 있으며, 플랫폼의 균형, 규모, 다양성은 수준 높은 글로벌 채용을 가능하게 합니다.</p>
                                 
-                            <p>We ensure to be a trusted partner through our specialized services,
-                                  discovering, recruiting, and hiring to follow-up management.</p>
+                            <p>우수한 인재 발굴, 최고의 기업 추천, 채용, 사후 관리까지 NHA만의 전문적이고 차별화된 서비스로 우리는 기업과 후보자들의 믿음과 신뢰가 지속될 수 있도록 앞으로도 많은 노력을 할 것입니다.</p>
                                 
                         </div>
                         <div class="col-lg-4 col-md-5 col-12 mx-auto">
@@ -261,11 +252,11 @@
                     <div class="row">
 
                         <div class="col-lg-6 col-6 ps-0">
-                            <img src="../images/gallery/1500_1000_wel.jpeg" class="img-fluid galleryImage" alt="get a vaccine" title="get a vaccine for yourself">
+                            <img src="images/gallery/1500_1000_wel.jpeg" class="img-fluid galleryImage" alt="get a vaccine" title="get a vaccine for yourself">
                         </div>
 
                         <div class="col-lg-6 col-6 pe-0">
-                            <img src="../images/gallery/1500_1000_shake.jpeg" class="img-fluid galleryImage" alt="wear a mask" title="wear a mask to protect yourself">
+                            <img src="images/gallery/1500_1000_shake.jpeg" class="img-fluid galleryImage" alt="wear a mask" title="wear a mask to protect yourself">
                         </div>
 
                     </div>
@@ -281,10 +272,9 @@
                         <div class="timeline">
                             <div class="row g-0 justify-content-end justify-content-md-around align-items-start timeline-nodes">
                                 <div class="col-9 col-md-5 me-md-4 me-lg-0 order-3 order-md-1 timeline-content bg-white shadow-lg">
-                                    <h3 class=" text-light">Resume Review</h3>
+                                    <h3 class=" text-light">이력서 검토</h3>
 
-                                    <p style="text-align: left;">After carefully reviewing and analyzing the applicant's resume,
-                                         we recommend the ideal companies and positions for the applicant. </p>
+                                    <p style="text-align: left; font-size:20px;">지원자분의 이력서를 세밀하게 검토 및 분석 후, 지원 가능한 회사들과 포지션을 추천해 드립니다.</p>
                                 </div>
 
                                 <div class="col-3 col-sm-1 order-2 timeline-icons text-md-center">
@@ -298,12 +288,10 @@
 
                             <div class="row g-0 justify-content-end justify-content-md-around align-items-start timeline-nodes my-lg-5 my-4">
                                 <div class="col-9 col-md-5 ms-md-4 ms-lg-0 order-3 order-md-1 timeline-content bg-white shadow-lg">
-                                    <h3 class=" text-light">Virtual Interview</h3>
+                                    <h3 class=" text-light">비디오 인터뷰</h3>
 
-                                    <p style="text-align: left; ">Applicants are scheduled for interviews with companies they value.
-                                         We also share tips and help prepare for the interview. 
-                                         <br><br>If there is a situation where you will not be able to attend the interview, please notify us.
-                                        </p>
+                                    <p style="text-align: left; font-size:20px;">지원자분께서 희망하시는 회사들과의 인터뷰 일정을 예약 및 인터뷰 노하우를 공유해 드립니다. 
+                                        <br><br>불가피하게 면접에 참석하지 못할 상황이 발생할 경우, 저희에게 미리 알려주시길 부탁드립니다.</p>
                                 </div>
 
                                 <div class="col-3 col-sm-1 order-2 timeline-icons text-md-center">
@@ -317,11 +305,9 @@
 
                             <div class="row g-0 justify-content-end justify-content-md-around align-items-start timeline-nodes">
                                 <div class="col-9 col-md-5 me-md-4 me-lg-0 order-3 order-md-1 timeline-content bg-white shadow-lg">
-                                    <h3 class=" text-light">Notification of Acceptance</h3>
+                                    <h3 class=" text-light">합격 통보</h3>
 
-                                    <p style="text-align: left; ">Upon acceptance, the applicant’s strengths and 
-                                        offer will be informed to the company.
-                                        Even if the applicant is not accepted, no worries, we always set up alternatives.</p>
+                                    <p style="text-align: left; font-size:20px;">합격 시, 지원자분께 가장 좋은 조건의 오퍼를 받을 수 있도록 회사 측에 지원자분의 장점을 구체적으로 전달드리고 있으며, 불합격 시, 타 회사 인터뷰를 다시 진행해 드립니다.</p>
                                 </div>
 
                                 <div class="col-3 col-sm-1 order-2 timeline-icons text-md-center">
@@ -335,12 +321,10 @@
 
                             <div class="row g-0 justify-content-end justify-content-md-around align-items-start timeline-nodes my-lg-5 my-4">
                                 <div class="col-9 col-md-5 ms-md-4 ms-lg-0 order-3 order-md-1 timeline-content bg-white shadow-lg">
-                                    <h3 class=" text-light">Negotiation of Benefits</h3>
+                                    <h3 class=" text-light">복지 협의</h3>
 
-                                    <p style="text-align: left; ">Discuss the optimal plan for 
-                                        annual salary and benefits.<br><br>
-                                         We provide medical insurance, 401K, 
-                                         Paid Vacation, Paid Sick Days, work visas, and permanent residency relocation fees.</p>
+                                    <p style="text-align: left; font-size:20px;">연봉 및 복지혜택에 대하여 최적의 방안을 협의합니다.<br><br>의료보험, 401K, Paid Vacation, Paid Sick Days, 취업비자, 영주권
+                                        리로케이션 비용은 필수로 지원해 드립니다.</p>
                                 </div>
 
                                 <div class="col-3 col-sm-1 order-2 timeline-icons text-md-center">
@@ -354,12 +338,12 @@
 
                             <div class="row g-0 justify-content-end justify-content-md-around align-items-start timeline-nodes">
                                 <div class="col-9 col-md-5 me-md-4 me-lg-0 order-3 order-md-1 timeline-content bg-white shadow-lg">
-                                    <h3 class=" text-light">Follow Up Management</h3>
+                                    <h3 class=" text-light">사후 관리</h3>
 
-                                    <p style="text-align: left; ">Our care does not end when the applicant is hired.
-                                         We further continue to manage your career and provide options to switch companies for better benefits.<br><br>
-                                         NHA's professional services, from resume reviews to company recommendations and follow-up, 
-                                         are provided free of charge to applicants.
+                                    <p style="text-align: left; font-size:20px;">지원자분께서 채용이 되신 후에도 케이스를 끝내는 것이 아니라,
+                                         더 좋은 조건의 회사로의 이직과 커리어 관리도 계속적으로 해 드리고 있습니다.<br><br>
+                                        이력서 검토부터 회사 추천 및 사후관리까지 
+                                        NHA의 전문적인 서비스를 지원자분들께 무료로 제공해 드립니다. 
                                     </p>
                                 </div>
 
@@ -380,32 +364,32 @@
             <section class="section-padding" id="about">
                 <div class="container">
                     <div class="row">
-                        <h2 class="text-center mb-lg-5 mb-4">Positions</h2>
+                            <h2 class="text-center mb-lg-5 mb-4">모집부문</h2>
 
-                        <p class="text-center" style="font-size:20px;"> Accounting | Finance | Marketing | Purchasing
-                            | Logistics
-                            | SCM
-                            | Material Planner
-                            | Quality Control Engineer
-                            | Production Control Engineer
-                            | Process Engineer
-                            | Chemical Engineer
-                            | Mechanical Engineer
-                            | Electrical Engineer
-                            | Development | HR
-                            | Project Manager | Cost Accounting | IT specialist | Business Planner
-                             | Inside Sales | MES | ERP
-                        </p>
+                            <p class="text-center" style="font-size:20px;"> Accounting | Finance | Marketing | Purchasing
+                                | Logistics
+                                | SCM
+                                | Material Planner
+                                | Quality Control Engineer
+                                | Production Control Engineer
+                                | Process Engineer
+                                | Chemical Engineer
+                                | Mechanical Engineer
+                                | Electrical Engineer
+                                | Development | HR
+                                | Project Manager | Cost Accounting | IT specialist | Business Planner
+                                 | Inside Sales | MES | ERP
+                            </p>
 
-                        <br><br>
-                        <br><br>
-                        <p class="text-center">Locations: United States - location varies with open positions</p>
-                    </div>
+                            <br><br>
+                            <br><br>
+                            <p class="text-center">근무지역: 미국 전지역 - 오픈 포지션에 따라 근무지역 변동</p>
+                        </div>
 
                     </div>
                 </div>
             </section>
-            
+
             <section class="section-padding pb-0" id="reviews">
                 <div class="container">
                     <div class="row">
@@ -426,12 +410,12 @@
 
                                     <p class="text-primary d-block mt-2 mb-0 w-100"><strong>Best Care</strong></p>
 
-                                    <p class="reviews-text w-100">Thank you so much for allowing me to transfer to another company when I was laid off due to the covid 19.</p>
+                                    <p class="reviews-text w-100">COVID로 인해 해고되었을 때 다른 회사로 이직할 수 있게 해주셔서 너무 감사했습니다.</p>
 
-                                    <img src="../images/reviews/black.jpeg" class="img-fluid reviews-image" alt="">
+                                    <img src="images/reviews/black.jpeg" class="img-fluid reviews-image" alt="">
 
                                     <figcaption class="ms-4">
-                                        <strong>Mr.Kim</strong>
+                                        <strong>김수*</strong>
 
                                     </figcaption>
                                 </figure>
@@ -447,13 +431,13 @@
 
                                     <p class="text-primary d-block mt-2 mb-0 w-100"><strong>NHA cares everyone!</strong></p>
 
-                                    <p class="reviews-text w-100">A friend introduced me to NHA. They really understand the mindset of a job seeker and connect with companies from a job seeker's perspective. I would like to find my next company through NHA. 
+                                    <p class="reviews-text w-100">친구의 소개로 NHA를 알게 되었습니다. 구직자의 마음을 잘 이해해 주고, 구직자의 입장에서 회사를 연결해 주더라구요. 저의 다음 회사도 NHA를 통해서 찾고 싶습니다.
                                     </p>
 
-                                    <img src="../images/reviews/black.jpeg" class="img-fluid reviews-image" alt="">
+                                    <img src="images/reviews/black.jpeg" class="img-fluid reviews-image" alt="">
 
                                     <figcaption class="ms-4">
-                                        <strong>Ms.Lee</strong>
+                                        <strong>이현*</strong>
                                     </figcaption>
                                 </figure>
 
@@ -468,13 +452,13 @@
 
                                     <p class="text-primary d-block mt-2 mb-0 w-100"><strong>Great services!</strong></p>
 
-                                    <p class="reviews-text w-100">I work in HR for a global organization and have received multiple resumes from various recruiting firms, and NHA is my top choice. I have so much faith in NHA that I am now only interviewing candidates recommended by NHA.
+                                    <p class="reviews-text w-100">저는 글로벌 기업에서 HR 담당을 하고 있습니다. 여러 리크루팅 회사들로부터 이력서를 받아 왔는데요. 그중에서 1등은 NHA입니다. 현재는 NHA에서 추천해 주는 후보자들만 인터뷰하고 있을 정도로 NHA에 대한 믿음이 큽니다. 
                                     </p>
 
-                                    <img src="../images/reviews/black.jpeg" class="img-fluid reviews-image" alt="">
+                                    <img src="images/reviews/black.jpeg" class="img-fluid reviews-image" alt="">
 
                                     <figcaption class="ms-4">
-                                        <strong>Mr.Park</strong>
+                                        <strong>박동*</strong>
                                     </figcaption>
                                 </figure>
 
@@ -489,13 +473,13 @@
 
                                     <p class="text-primary d-block mt-2 mb-0 w-100"><strong>Best Advices</strong></p>
 
-                                    <p class="reviews-text w-100">As an international student, they were able to find me a job at a company that provided me with a permanent residency and helped me get a high salary at a US firm after I got my green card. I am a STEM major and was on OPT for three years, but thanks to NHA, I got my green card after a year and 7 months at my first company. I am now working for a large foreign company. Thank you NHA from the bottom of my heart!
+                                    <p class="reviews-text w-100">유학생이었던 저에게 영주권을 바로 진행해 주는 회사에 입사할 수 있게 해 주었고, 영주권 취득 후 높은 샐러리를 받고 미국 회사로 갈 수 있게 많은 도움을 주었습니다. 저는 STEM 전공자로 OPT 3년이었지만, NHA 덕분에 첫 번째 회사에서 1년 7개월 만에 영주권을 받았고, 현재는 외국계 대기업에서 근무를 하고 있습니다. 진심으로 감사드리고 싶습니다.
                                     </p>
 
-                                    <img src="../images/reviews/black.jpeg" class="img-fluid reviews-image" alt="">
+                                    <img src="images/reviews/black.jpeg" class="img-fluid reviews-image" alt="">
 
                                     <figcaption class="ms-4">
-                                        <strong>Mr.Song</strong>
+                                        <strong>송태*</strong>
                                     </figcaption>
                                 </figure>
 
@@ -510,12 +494,13 @@
 
                                     <p class="text-primary d-block mt-2 mb-0 w-100"><strong>Best Choices</strong></p>
 
-                                    <p class="reviews-text w-100">Hiring employees is hard for any organization. Finding the ideal employee for our business is difficult, and that's where NHA has a tremendous amount of experience.                                    </p>
+                                    <p class="reviews-text w-100">어느 회사든지 직원 채용은 힘듭니다. 우리 회사에 적합한 후보자를 찾는 일은 정말 어렵습니다. 그런 점에서 NHA는 엄청난 노하우를 갖고 있습니다.
+                                    </p>
 
-                                    <img src="../images/reviews/black.jpeg" class="img-fluid reviews-image" alt="">
+                                    <img src="images/reviews/black.jpeg" class="img-fluid reviews-image" alt="">
 
                                     <figcaption class="ms-4">
-                                        <strong>Ms.Jung</strong>
+                                        <strong>정기*</strong>
                                     </figcaption>
                                 </figure>
                                
@@ -559,7 +544,7 @@
                                         </div>
 
                                         <div class="col-lg-3 col-md-4 col-6 mx-auto">
-                                            <button type="submit" class="form-control" id="submit-button">Book an appointment</button>
+                                            <button type="submit" class="form-control" id="submit-button">상담예약</button>
                                         </div>
                                     </div>
                                 </form>
@@ -586,76 +571,76 @@
             <div class="wrapper">
               <div class="logo_track">
                   <div class="logo_item" >
-                      <img src="../images/Samsung.png" width="150.72" height="50.22" alt=""/>
+                      <img src="images/Samsung.png" width="150.72" height="50.22" alt=""/>
                   </div>
                   <div class="logo_item" >
-                      <img src="../images/LG.png" width="150.519" height="71.5183" alt=""/>
+                      <img src="images/LG.png" width="150.519" height="71.5183" alt=""/>
                   </div>
                   <div class="logo_item">
-                      <img src="../images/Sk.png" width="122.419" height="99.5673" alt=""/>
+                      <img src="images/Sk.png" width="122.419" height="99.5673" alt=""/>
                   </div>
                   <div class="logo_item" >
-                      <img src="../images/Lotte.png" width="169.059" height="52.9518" alt=""/>
+                      <img src="images/Lotte.png" width="169.059" height="52.9518" alt=""/>
                   </div>
                   <div class="logo_item">
-                      <img src="../images/Honda.png" width="112.752" height="109.256" alt=""/>
+                      <img src="images/Honda.png" width="112.752" height="109.256" alt=""/>
                   </div>
                   <div class="logo_item">
-                      <img src="../images/Bmw.png" width="110.981" height="110.981" alt=""/>
+                      <img src="images/Bmw.png" width="110.981" height="110.981" alt=""/>
                   </div>
                   <div class="logo_item">
-                      <img src="../images/Tesla.png" width="97.2401" height="124.759" alt=""/>
+                      <img src="images/Tesla.png" width="97.2401" height="124.759" alt=""/>
                   </div>
                   <div class="logo_item" >
-                      <img src="../images/Chrysler.png" width="180.209" height="41.8288" alt=""/>
+                      <img src="images/Chrysler.png" width="180.209" height="41.8288" alt=""/>
                   </div>
                   <div class="logo_item">
-                      <img src="../images/Hyundai.png" width="151.417" height="70.5481" alt=""/>
+                      <img src="images/Hyundai.png" width="151.417" height="70.5481" alt=""/>
                   </div>
                   <div class="logo_item">
-                      <img src="../images/Kia.png" width="179.532" height="41.9972" alt=""/>
+                      <img src="images/Kia.png" width="179.532" height="41.9972" alt=""/>
                   </div>
                   <div class="logo_item">
-                      <img src="../images/Hyosung.png" width="175.1385" height="46.9845" alt=""/>
+                      <img src="images/Hyosung.png" width="175.1385" height="46.9845" alt=""/>
                   </div>
                   <div class="logo_item">
-                      <img src="../images/Hanwha.png" width="174.1905" height="47.61" alt=""/>
+                      <img src="images/Hanwha.png" width="174.1905" height="47.61" alt=""/>
                   </div>
                   <div class="logo_item" >
-                    <img src="../images/Samsung.png" width="150.72" height="50.22" alt=""/>
+                    <img src="images/Samsung.png" width="150.72" height="50.22" alt=""/>
                 </div>
                 <div class="logo_item" >
-                    <img src="../images/LG.png" width="150.519" height="71.5183" alt=""/>
+                    <img src="images/LG.png" width="150.519" height="71.5183" alt=""/>
                 </div>
                 <div class="logo_item">
-                    <img src="../images/Sk.png" width="122.419" height="99.5673" alt=""/>
+                    <img src="images/Sk.png" width="122.419" height="99.5673" alt=""/>
                 </div>
                 <div class="logo_item" >
-                    <img src="../images/Lotte.png" width="169.059" height="52.9518" alt=""/>
+                    <img src="images/Lotte.png" width="169.059" height="52.9518" alt=""/>
                 </div>
                 <div class="logo_item">
-                    <img src="../images/Honda.png" width="112.752" height="109.256" alt=""/>
+                    <img src="images/Honda.png" width="112.752" height="109.256" alt=""/>
                 </div>
                 <div class="logo_item">
-                    <img src="../images/Bmw.png" width="110.981" height="110.981" alt=""/>
+                    <img src="images/Bmw.png" width="110.981" height="110.981" alt=""/>
                 </div>
                 <div class="logo_item">
-                    <img src="../images/Tesla.png" width="97.2401" height="124.759" alt=""/>
+                    <img src="images/Tesla.png" width="97.2401" height="124.759" alt=""/>
                 </div>
                 <div class="logo_item" >
-                    <img src="../images/Chrysler.png" width="180.209" height="41.8288" alt=""/>
+                    <img src="images/Chrysler.png" width="180.209" height="41.8288" alt=""/>
                 </div>
                 <div class="logo_item">
-                    <img src="../images/Hyundai.png" width="151.417" height="70.5481" alt=""/>
+                    <img src="images/Hyundai.png" width="151.417" height="70.5481" alt=""/>
                 </div>
                 <div class="logo_item">
-                    <img src="../images/Kia.png" width="179.532" height="41.9972" alt=""/>
+                    <img src="images/Kia.png" width="179.532" height="41.9972" alt=""/>
                 </div>
                 <div class="logo_item">
-                    <img src="../images/Hyosung.png" width="175.1385" height="46.9845" alt=""/>
+                    <img src="images/Hyosung.png" width="175.1385" height="46.9845" alt=""/>
                 </div>
                 <div class="logo_item">
-                    <img src="../images/Hanwha.png" width="174.1905" height="47.61" alt=""/>
+                    <img src="images/Hanwha.png" width="174.1905" height="47.61" alt=""/>
                 </div>
               </div>
             </div>
@@ -719,11 +704,11 @@
         </footer>
 
         <!-- JAVASCRIPT FILES -->
-        <script src="../js/jquery.min.js"></script>
-        <script src="../js/bootstrap.bundle.min.js"></script>
-        <script src="../js/owl.carousel.min.js"></script>
-        <script src="../js/scrollspy.min.js"></script>
-        <script src="../js/custom.js"></script>
+        <script src="js/jquery.min.js"></script>
+        <script src="js/bootstrap.bundle.min.js"></script>
+        <script src="js/owl.carousel.min.js"></script>
+        <script src="js/scrollspy.min.js"></script>
+        <script src="js/custom.js"></script>
 <!--
 
 TemplateMo 566 Medic Care
